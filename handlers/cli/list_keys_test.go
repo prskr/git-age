@@ -25,7 +25,7 @@ func TestListKeysCliHandler_Run(t *testing.T) {
 		return
 	}
 
-	id := testx.ResultOf(t, age.GenerateX25519Identity)
+	id := testx.ResultOf(t, age.GenerateX25519Identity) //nolint:staticcheck // test covers X25519 compatibility
 	if _, err = keysFile.Write([]byte(id.String() + "\n")); err != nil {
 		t.Errorf("failed to write identity to keys.txt file: %v", err)
 		return

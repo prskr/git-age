@@ -22,7 +22,7 @@ func TestAddRecipientCliHandler_Run(t *testing.T) {
 
 	setup := prepareTestRepo(t)
 
-	idToAdd, err := age.GenerateX25519Identity()
+	idToAdd, err := age.GenerateX25519Identity() //nolint:staticcheck // test covers X25519 compatibility
 	if err != nil {
 		t.Errorf("failed to generate identity: %v", err)
 		return

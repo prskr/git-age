@@ -101,7 +101,7 @@ func TestInitCliHandler_Run(t *testing.T) {
 				_ = recipientsFile.Close()
 			})
 
-			if _, err := age.ParseRecipients(recipientsFile); err != nil {
+			if _, err := age.ParseRecipients(recipientsFile); err != nil { //nolint:staticcheck // test covers X25519 compatibility
 				t.Errorf("failed to parse recipients: %v", err)
 				return
 			}
