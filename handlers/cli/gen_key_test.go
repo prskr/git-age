@@ -53,7 +53,7 @@ func TestGenKeyCliHandler_Run(t *testing.T) {
 		return
 	}
 
-	if _, err := age.ParseRecipients(outBuf); err != nil {
+	if _, err := age.ParsePostQuantumRecipients(outBuf); err != nil {
 		t.Errorf("failed to parse identities: %v", err)
 		return
 	}

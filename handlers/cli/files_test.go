@@ -120,7 +120,7 @@ func TestReEncryptFilesCliHandler_Run(t *testing.T) {
 	setup := prepareTestRepo(t)
 
 	// add a recipient to the repository before re-encrypting
-	newId, err := age.GenerateX25519Identity()
+	newId, err := age.GenerateX25519Identity() //nolint:staticcheck // test covers X25519 compatibility
 	if err != nil {
 		t.Errorf("failed to generate identity: %v", err)
 		return

@@ -38,7 +38,7 @@ func TestRecipientsFile_All(t *testing.T) {
 			name: "single recipient",
 			setup: func(tb testing.TB, rwfs ports.ReadWriteFS) {
 				tb.Helper()
-				id, err := age.GenerateX25519Identity()
+				id, err := age.GenerateX25519Identity() //nolint:staticcheck // test covers X25519 compatibility
 				if err != nil {
 					tb.Fatalf("failed to create age identity: %v", err)
 				}
@@ -55,7 +55,7 @@ func TestRecipientsFile_All(t *testing.T) {
 				tb.Helper()
 				publicKeys := make([]string, 0, 5)
 				for range 5 {
-					id, err := age.GenerateX25519Identity()
+					id, err := age.GenerateX25519Identity() //nolint:staticcheck // test covers X25519 compatibility
 					if err != nil {
 						tb.Fatalf("failed to create age identity: %v", err)
 					}

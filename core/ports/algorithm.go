@@ -28,7 +28,7 @@ func (a IdentityAlgorithm) ParseRecipient(raw string) (age.Recipient, error) {
 	case IdentityAlgorithmHybrid:
 		return age.ParseHybridRecipient(raw)
 	case IdentityAlgorithmX25519:
-		return age.ParseX25519Recipient(raw)
+		return age.ParseX25519Recipient(raw) //nolint:staticcheck // X25519 stays supported for existing recipients
 	case IdentityAlgorithmUnknown:
 		fallthrough
 	default:
@@ -36,7 +36,7 @@ func (a IdentityAlgorithm) ParseRecipient(raw string) (age.Recipient, error) {
 			return age.ParseHybridRecipient(raw)
 		}
 
-		return age.ParseX25519Recipient(raw)
+		return age.ParseX25519Recipient(raw) //nolint:staticcheck // X25519 stays supported for existing recipients
 	}
 }
 
@@ -56,7 +56,7 @@ func (a *IdentityAlgorithm) UnmarshalText(text []byte) error {
 func (a IdentityAlgorithm) Generate() (Identity, error) {
 	switch a {
 	case IdentityAlgorithmX25519:
-		identity, err := age.GenerateX25519Identity()
+		identity, err := age.GenerateX25519Identity() //nolint:staticcheck // explicit x25519 opt-in
 		if err != nil {
 			return nil, err
 		}

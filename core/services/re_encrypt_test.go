@@ -30,7 +30,7 @@ func TestReEncryptWalkFunc(t *testing.T) {
 	t.Parallel()
 	setup := prepareRepo(t)
 
-	additionalId, err := age.GenerateX25519Identity()
+	additionalId, err := age.GenerateX25519Identity() //nolint:staticcheck // test covers X25519 compatibility
 	if err != nil {
 		t.Fatalf("failed to generate identity: %v", err)
 	}
@@ -123,7 +123,7 @@ func prepareRepo(tb testing.TB) (s *testSetup) {
 	s = new(testSetup)
 
 	var err error
-	s.id, err = age.GenerateX25519Identity()
+	s.id, err = age.GenerateX25519Identity() //nolint:staticcheck // test covers X25519 compatibility
 	if err != nil {
 		tb.Fatalf("failed to generate identity: %v", err)
 	}

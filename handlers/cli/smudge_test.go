@@ -76,7 +76,7 @@ func encryptFileToBuffer(tb testing.TB, filePath string) *bytes.Buffer {
 		}
 	}()
 
-	r, err := age.ParseRecipients(bytes.NewReader(recipients))
+	r, err := age.ParseRecipients(bytes.NewReader(recipients)) //nolint:staticcheck // test covers X25519 compatibility
 	if err != nil {
 		tb.Fatalf("failed to parse recipients: %v", err)
 	}

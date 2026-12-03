@@ -137,7 +137,7 @@ func TestAgentIdentitiesStore_Identities(t *testing.T) {
 				context.Context,
 				*connect.Request[agentv1.GetIdentitiesRequest],
 			) (*connect.Response[agentv1.GetIdentitiesResponse], error) {
-				id, err := age.GenerateX25519Identity()
+				id, err := age.GenerateX25519Identity() //nolint:staticcheck // test covers X25519 compatibility
 				if err != nil {
 					return nil, err
 				}

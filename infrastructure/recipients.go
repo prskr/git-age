@@ -36,11 +36,11 @@ func (r RecipientsFile) All() ([]age.Recipient, error) {
 		_ = existingRecipients.Close()
 	}()
 
-	return age.ParseRecipients(existingRecipients)
+	return age.ParseRecipients(existingRecipients) //nolint:staticcheck // existing recipients files may contain X25519 keys
 }
 
 func (r RecipientsFile) Append(pubKey string, comment string) (recipients []age.Recipient, err error) {
-	recipients, err = age.ParseRecipients(strings.NewReader(pubKey))
+	recipients, err = age.ParseRecipients(strings.NewReader(pubKey)) //nolint:staticcheck // X25519 recipients stay supported
 	if err != nil {
 		return nil, fmt.Errorf("failed to parse public key: %w", err)
 	}

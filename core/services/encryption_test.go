@@ -31,7 +31,7 @@ func TestAgeSealer_AddRecipients(t *testing.T) {
 					tb.Helper()
 
 					return []age.Recipient{
-						testx.ResultOf(t, age.GenerateX25519Identity).Recipient(),
+						testx.ResultOf(t, age.GenerateHybridIdentity).Recipient(),
 					}
 				},
 			},
@@ -84,7 +84,7 @@ func TestAgeSealer_AddIdentities(t *testing.T) {
 					tb.Helper()
 
 					return []age.Identity{
-						testx.ResultOf(t, age.GenerateX25519Identity),
+						testx.ResultOf(t, age.GenerateHybridIdentity),
 					}
 				},
 			},
