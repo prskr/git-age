@@ -1,5 +1,8 @@
 buf.build/gen/go/git-age/agent/connectrpc/go v1.21.0-20240411154421-ccdd2e6e6f4f.1 h1:gE3x/mU9ewWDTPdulVM/X8uMG7cWu87g1onWLBy3Lbc=
 buf.build/gen/go/git-age/agent/connectrpc/go v1.21.0-20240411154421-ccdd2e6e6f4f.1/go.mod h1:bLeeKVrl8ywM8aFbnddtcDYz9SRBNAQJRF3yrwAKZCE=
+buf.build/gen/go/git-age/agent/connectrpc/go v1.21.1-20240411154421-ccdd2e6e6f4f.1 h1:QOK8TP1NphMc6jNwSXzWNc78TGdgsjJ5NL7G8c3GHBg=
+buf.build/gen/go/git-age/agent/connectrpc/go v1.21.1-20240411154421-ccdd2e6e6f4f.1/go.mod h1:WnvHa+bqntBqlnbxss09xYQVAk+GBbF3y5U74aiL+CA=
+buf.build/gen/go/git-age/agent/connectrpc/go/v2 v2.2.0-20240411154421-ccdd2e6e6f4f.1/go.mod h1:CzBH4HWNYU8sLO3aeo0YHxgVW9nrm8lDu6OO3suZPi8=
 buf.build/gen/go/git-age/agent/protocolbuffers/go v1.36.12-20240411154421-ccdd2e6e6f4f.2 h1:i0n2XNR4mvDz92/f7YeTgiu5RYo2nMFodwMC13s6zE8=
 buf.build/gen/go/git-age/agent/protocolbuffers/go v1.36.12-20240411154421-ccdd2e6e6f4f.2/go.mod h1:PELnJjlL8G6Oj5aDkFDhPMdFL6ONkZRJDSwDGwSUygA=
 buf.build/gen/go/grpc/grpc/connectrpc/go v1.21.0-20260923205556-5fcf876e6ed8.1 h1:2Z0Rd1LBldkAU0Q1XFUq5d1TUJkuNHr01BH9zNy0xzU=
@@ -10,6 +13,8 @@ c2sp.org/CCTV/age v0.0.0-20251208015420-e9274a7bdbfd h1:ZLsPO6WdZ5zatV4UfVpr7oAw
 c2sp.org/CCTV/age v0.0.0-20251208015420-e9274a7bdbfd/go.mod h1:SrHC2C7r5GkDk8R+NFVzYy/sdj0Ypg9htaPXQq5Cqeo=
 connectrpc.com/connect v1.21.0 h1:LhqSJt7jHf5NJBo9Jq/t/9FjcYAideif0mg+qe2jCUs=
 connectrpc.com/connect v1.21.0/go.mod h1:A2ygJrukXwWy32vkCAAHNVguZrqZ+jeZ9rGRnGR4dN4=
+connectrpc.com/connect v1.21.1 h1:h2kacdlzXpZU2OQFSv98xkjYXNUSr/ptxmGVbS/+CRM=
+connectrpc.com/connect v1.21.1/go.mod h1:fhMcVJ5w6r/yTYhnkEbW6+sIF7OZ5Ay7KYgmfebh2ek=
 connectrpc.com/grpchealth v1.4.0 h1:MJC96JLelARPgZTiRF9KRfY/2N9OcoQvF2EWX07v2IE=
 connectrpc.com/grpchealth v1.4.0/go.mod h1:WhW6m1EzTmq3Ky1FE8EfkIpSDc6TfUx2M2KqZO3ts/Q=
 connectrpc.com/grpchealth v1.5.0 h1:nHEVTwz9WYKxW2JTYUFD337q76oAZMvot9jX0WjVCQo=
